@@ -1,2 +1,5 @@
 # LeetCode
-hi there it,s me ashwin 
+#ashwins
+#reverseinteger
+#reversestring
+#singlenumber
